@@ -89,7 +89,7 @@ export function StarLab() {
           </div>
           <div>
             <h1 className="font-heading text-2xl font-bold tracking-tight text-balance md:text-3xl">
-              Stellar Spectroscopy Lab
+              Stellar Absorption Lab
             </h1>
             <p className="mt-1 max-w-2xl text-sm text-muted-foreground text-pretty">
               Tune six physical factors and watch a star's absorption spectrum respond in real time.
