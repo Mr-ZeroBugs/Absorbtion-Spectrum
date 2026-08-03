@@ -14,7 +14,7 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: "Stellar Spectroscopy Lab — Build a Star",
+  title: "Stellar Absorption Lab",
   description:
     "Interactive simulator: shape a star's absorption spectrum with temperature, composition, ionization, radial velocity, rotation, and surface gravity.",
   generator: "v0.app",
